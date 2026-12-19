@@ -8,3 +8,8 @@ prp/
 *.iml
 examples/hellodo/worker/worker.js
 .wrangler/
+.env
+*.key
+*.pem
+*.p12
+credentials.json
