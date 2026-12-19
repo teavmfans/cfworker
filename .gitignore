@@ -1,0 +1,10 @@
+target/
+*.log
+*.jar
+.claude/
+CLAUDE.md
+prp/
+.idea/
+*.iml
+examples/hellodo/worker/worker.js
+.wrangler/

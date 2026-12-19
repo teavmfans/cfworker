@@ -1,0 +1,7 @@
+{
+  "name": "hello-do",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "durable_objects": { "bindings": [{ "name": "COUNTER", "class_name": "CounterDO" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CounterDO"] }]
+}
