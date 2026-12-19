@@ -11,7 +11,7 @@
         <teavm.version>0.17.0</teavm.version>
     </properties>
     <dependencies>
-        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-cfworker</artifactId><version>0.1-SNAPSHOT</version></dependency>
+        <dependency><groupId>io.github.teavmfans</groupId><artifactId>teavmfans-cfworker</artifactId><version>0.1</version></dependency>
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-classlib</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-jso</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-jso-apis</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>

@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.teavmfans</groupId>
     <artifactId>teavmfans-cfworker</artifactId>
-    <version>0.1-SNAPSHOT</version>
+    <version>0.1</version>
     <name>cfworker</name>
     <description>TeaVM plugin that makes a Java class the entry point of a Cloudflare Worker</description>
     <url>https://github.com/teavmfans/cfworker</url>
@@ -39,6 +39,10 @@
         <dependency><groupId>org.teavm</groupId><artifactId>teavm-platform</artifactId><version>${teavm.version}</version><scope>provided</scope></dependency>
     </dependencies>
     <build>
+        <resources>
+            <resource><directory>src/main/resources</directory></resource>
+            <resource><directory>${project.basedir}</directory><includes><include>LICENSE</include></includes><targetPath>META-INF</targetPath></resource>
+        </resources>
         <plugins>
             <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.14.0</version></plugin>
         </plugins>

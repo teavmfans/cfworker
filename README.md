@@ -10,7 +10,7 @@ Add the dependency next to TeaVM's, set `jsModuleType` to `ES2015`, and point `m
 <dependency>
     <groupId>io.github.teavmfans</groupId>
     <artifactId>teavmfans-cfworker</artifactId>
-    <version>0.1-SNAPSHOT</version>
+    <version>0.1</version>
 </dependency>
 ```
 
