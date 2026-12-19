@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>io.github.teavmfans</groupId>
     <artifactId>teavmfans-cfworker</artifactId>
-    <version>0.1</version>
+    <version>0.2-SNAPSHOT</version>
     <name>cfworker</name>
     <description>TeaVM plugin that makes a Java class the entry point of a Cloudflare Worker</description>
     <url>https://github.com/teavmfans/cfworker</url>
